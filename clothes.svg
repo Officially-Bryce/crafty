@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+      <rect width="900" height="700" fill="#e8ddd4"/>
+      <circle cx="450" cy="270" r="145" fill="none" stroke="#7e655a" stroke-width="16" stroke-dasharray="15 14"/>
+      <path d="M320 310c70-85 190-85 260 0M330 350c80-60 160-60 240 0M350 390c70-42 130-42 200 0"
+            fill="none" stroke="#7e655a" stroke-width="14" stroke-linecap="round" opacity=".75"/>
+      <text x="450" y="535" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" letter-spacing="6" fill="#7e655a">ACCESSORIES</text>
+      <text x="450" y="585" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#7e655a">Replace this image with your product photo</text>
+    </svg>

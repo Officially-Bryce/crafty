@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Crafty Vbear creates charming handmade crochet bags, accessories, hats, clothes, and flowers." />
+  <title>Crafty Vbear | Handmade Crochet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">Handmade with love • Custom orders welcome • Made in the Philippines</div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Crafty Vbear home">
+      <img src="logo.svg" alt="Crafty Vbear logo">
+    </a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#shop">Shop</a>
+      <a href="#custom">Custom Orders</a>
+      <a href="#about">About</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#order">Order Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">Soft. Thoughtful. Handmade.</span>
+        <h1>Crochet pieces made to feel <em>uniquely yours.</em></h1>
+        <p>Discover lovingly handmade crochet bags, accessories, hats, clothes, and flowers—crafted one stitch at a time by Crafty Vbear.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shop">Explore Products</a>
+          <a class="btn btn-secondary" href="#order">Request a Custom Piece</a>
+        </div>
+        <div class="hero-notes">
+          <span>♡ Handmade</span>
+          <span>✦ Customizable</span>
+          <span>☁ Gift-ready</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Crochet-themed illustration">
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+        <div class="yarn-card">
+          <div class="yarn-ball">
+            <span class="ear left"></span>
+            <span class="ear right"></span>
+            <span class="face">• ᴗ •</span>
+          </div>
+          <p>Made with patience,<br>packed with love.</p>
+        </div>
+        <div class="floating-tag">100% handmade</div>
+      </div>
+    </section>
+
+    <section class="mini-features">
+      <article><strong>Slow-made quality</strong><span>Each piece receives careful attention.</span></article>
+      <article><strong>Personalized details</strong><span>Choose colors, sizes, and styles.</span></article>
+      <article><strong>Thoughtful gifting</strong><span>Perfect for birthdays and special days.</span></article>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="section-heading">
+        <span class="eyebrow">The Crafty Vbear Collection</span>
+        <h2>Find your next handmade favorite</h2>
+        <p>Browse by category, then edit the sample products with your own photos, names, prices, and descriptions.</p>
+      </div>
+
+      <div class="category-tabs" role="tablist" aria-label="Product categories">
+        <button class="category-tab active" data-filter="all">All</button>
+        <button class="category-tab" data-filter="bags">Bags</button>
+        <button class="category-tab" data-filter="accessories">Accessories</button>
+        <button class="category-tab" data-filter="hats">Hats</button>
+        <button class="category-tab" data-filter="clothes">Clothes</button>
+        <button class="category-tab" data-filter="flowers">Flowers</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="section custom-section" id="custom">
+      <div class="custom-image">
+        <div class="custom-card">
+          <span>YOUR IDEA</span>
+          <div class="stitch-line"></div>
+          <span>OUR HANDS</span>
+          <div class="stitch-line"></div>
+          <span>ONE SPECIAL PIECE</span>
+        </div>
+      </div>
+      <div class="custom-copy">
+        <span class="eyebrow">Custom Crochet</span>
+        <h2>Have something special in mind?</h2>
+        <p>Tell us your preferred product, colors, size, design inspiration, and target date. We will review the request and send a quote before production begins.</p>
+        <ol>
+          <li><b>Share your idea.</b> Submit the order form below.</li>
+          <li><b>Approve the details.</b> We confirm the design, price, and timeline.</li>
+          <li><b>We start stitching.</b> Your handmade piece comes to life.</li>
+        </ol>
+        <a class="btn btn-primary" href="#order">Start a Custom Order</a>
+      </div>
+    </section>
+
+    <section class="section warm-section" id="about">
+      <div class="about-card">
+        <span class="eyebrow">About Us</span>
+        <h2>Little loops of yarn, made with a lot of heart.</h2>
+        <p>Crafty Vbear is a handmade crochet shop that turns soft yarn into charming, useful, and meaningful pieces. Every item is thoughtfully crafted to celebrate creativity, comfort, and the joy of owning something truly handmade.</p>
+        <p>From everyday accessories to personalized gifts, our goal is to create crochet pieces that make people smile and feel special.</p>
+        <div class="signature">— The Crafty Vbear Team ♡</div>
+      </div>
+      <div class="about-values">
+        <article><span>01</span><h3>Made by hand</h3><p>No mass production—just thoughtful, patient craftsmanship.</p></article>
+        <article><span>02</span><h3>Made for you</h3><p>Colors and details can be adjusted to suit your style.</p></article>
+        <article><span>03</span><h3>Made to last</h3><p>We choose materials and stitches with quality in mind.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="section-heading">
+        <span class="eyebrow">Kind Words</span>
+        <h2>Loved by our happy customers</h2>
+      </div>
+      <div class="testimonial-grid">
+        <blockquote>
+          <div class="stars">★★★★★</div>
+          <p>“The bag was even prettier in person! The stitches were neat, the color was exactly what I requested, and the packaging felt so thoughtful.”</p>
+          <footer>— Mia R.</footer>
+        </blockquote>
+        <blockquote>
+          <div class="stars">★★★★★</div>
+          <p>“I ordered crochet flowers as a gift and they looked beautiful. I love that they will last much longer than fresh flowers.”</p>
+          <footer>— Camille D.</footer>
+        </blockquote>
+        <blockquote>
+          <div class="stars">★★★★★</div>
+          <p>“Crafty Vbear was easy to talk to and helped me choose the perfect size. My custom hat is soft, comfortable, and adorable!”</p>
+          <footer>— Bea S.</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section order-section" id="order">
+      <div class="order-intro">
+        <span class="eyebrow">Order Form</span>
+        <h2>Let’s create something lovely.</h2>
+        <p>Complete the form and click “Prepare Order.” Your email app will open with the order details ready to send.</p>
+        <div class="order-note">
+          <strong>Before publishing:</strong>
+          <p>Open <code>script.js</code> and replace <code>your-email@example.com</code> with your real business email.</p>
+        </div>
+      </div>
+
+      <form class="order-form" id="orderForm">
+        <div class="form-row">
+          <label>Full Name<input type="text" name="name" required placeholder="Your name"></label>
+          <label>Email Address<input type="email" name="email" required placeholder="you@example.com"></label>
+        </div>
+        <div class="form-row">
+          <label>Contact Number<input type="text" name="phone" placeholder="+63 9XX XXX XXXX"></label>
+          <label>Product Category
+            <select name="category" required>
+              <option value="">Choose a category</option>
+              <option>Bags</option>
+              <option>Accessories</option>
+              <option>Hats</option>
+              <option>Clothes</option>
+              <option>Flowers</option>
+            </select>
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Product / Design<input type="text" name="product" required placeholder="Example: Mini tulip shoulder bag"></label>
+          <label>Quantity<input type="number" name="quantity" min="1" value="1" required></label>
+        </div>
+        <div class="form-row">
+          <label>Preferred Colors<input type="text" name="colors" placeholder="Cream, sage green, pink..."></label>
+          <label>Target Date<input type="date" name="date"></label>
+        </div>
+        <label>Size / Measurements<input type="text" name="size" placeholder="Add measurements when ordering clothes or hats"></label>
+        <label>Order Details<textarea name="details" rows="5" placeholder="Describe your preferred style, custom details, delivery location, or questions."></textarea></label>
+        <button type="submit" class="btn btn-primary full-width">Prepare Order</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section faq-section">
+      <div class="section-heading">
+        <span class="eyebrow">Frequently Asked Questions</span>
+        <h2>Before you place an order</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>How long does a crochet order take?</summary><p>Production time depends on the size and complexity of the design. Update this answer with your usual turnaround time, such as 7–14 days.</p></details>
+        <details><summary>Can I request a different color or size?</summary><p>Yes. Most products can be customized depending on yarn availability and the requested design.</p></details>
+        <details><summary>Do you require a down payment?</summary><p>Edit this answer to include your actual payment policy, accepted payment methods, and required down payment.</p></details>
+        <details><summary>How do I care for my crochet item?</summary><p>Hand wash gently with mild soap, avoid twisting, reshape while damp, and dry flat away from direct sunlight.</p></details>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div>
+        <span class="eyebrow">Contact Us</span>
+        <h2>Come say hello.</h2>
+        <p>Questions, collaborations, and custom requests are always welcome.</p>
+      </div>
+      <div class="contact-cards">
+        <a href="mailto:your-email@example.com"><span>Email</span><strong>your-email@example.com</strong></a>
+        <a href="#" aria-label="Instagram"><span>Instagram</span><strong>@craftyvbear</strong></a>
+        <a href="#" aria-label="Facebook"><span>Facebook</span><strong>Crafty Vbear</strong></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <img src="logo.svg" alt="Crafty Vbear">
+      <p>Handmade crochet pieces for soft, joyful living.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <a href="#shop">Bags</a><a href="#shop">Accessories</a><a href="#shop">Hats</a><a href="#shop">Clothes</a><a href="#shop">Flowers</a>
+    </div>
+    <div>
+      <h4>Information</h4>
+      <a href="#about">About Us</a><a href="#order">Order Form</a><a href="#testimonials">Reviews</a><a href="#contact">Contact</a>
+    </div>
+    <div>
+      <h4>Stay connected</h4>
+      <p>Follow our handmade journey and new releases.</p>
+      <div class="social-row"><a href="#">IG</a><a href="#">FB</a><a href="#">TT</a></div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Crafty Vbear. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
