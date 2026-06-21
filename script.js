@@ -142,7 +142,7 @@ orderForm.addEventListener("submit", event => {
   event.preventDefault();
   const data = new FormData(orderForm);
 
-  if (BUSINESS_EMAIL === "your-email@example.com") {
+  if (BUSINESS_EMAIL === "soft.threads.business@gmail.com") {
     formStatus.textContent = "Please replace the sample business email in script.js before accepting orders.";
     return;
   }
