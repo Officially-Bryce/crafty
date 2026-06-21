@@ -4,7 +4,7 @@
    ========================================================= */
 
 // 1) Replace this with the email address that should receive orders.
-const BUSINESS_EMAIL = "your-email@example.com";
+const BUSINESS_EMAIL = "soft.threads.business@gmail.com";
 
 // 2) Edit, remove, duplicate, or add products here.
 // image: Place your photo inside assets/images, then write its path.
